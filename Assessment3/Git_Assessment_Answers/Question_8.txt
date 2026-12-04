@@ -1,0 +1,9 @@
+Question 8 - Stop Tracking config.env
+
+git rm --cached config.env
+git commit -m "Stop tracking config.env"
+git push origin main
+
+Adding config.env to .gitignore does not stop Git tracking a file that is already tracked. The ignore rule only applies to untracked files.
+
+Rahul should change or revoke the exposed database password and update the application configuration with the new password.

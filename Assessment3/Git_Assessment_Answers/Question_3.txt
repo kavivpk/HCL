@@ -1,0 +1,7 @@
+Question 3 - Commit Only the Finished Work
+
+git add attendance.py report.py
+git commit -m "Add attendance report"
+git status
+
+Only attendance.py and report.py are committed. The status shows notes.txt as modified and unstaged.

@@ -1,0 +1,6 @@
+Question 1 - Starting Version Control
+
+git init -b main
+git status
+
+This creates the repository with main as its first branch. The status shows billing.c, utils.c and README.md as untracked files.

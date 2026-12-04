@@ -1,0 +1,9 @@
+Question 10 - Fix the Last Commit Before Pushing
+
+git add login.css
+git commit --amend -m "Add login page"
+git log --oneline -2
+
+This adds login.css to the latest commit and corrects its message without creating another commit.
+
+Do not amend a commit that has already been pushed to a shared branch. Amending changes the commit ID and can disrupt the history that other people have already pulled.

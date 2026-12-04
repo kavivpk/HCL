@@ -1,0 +1,8 @@
+Question 6 - Sync with Teammates Before Pushing
+
+git fetch origin
+git log main..origin/main --oneline
+git merge origin/main
+git push origin main
+
+The fetch downloads the remote updates without merging them. The log shows the commits on origin/main that are not on local main. The merge combines them with the local work, and the push publishes the combined result.

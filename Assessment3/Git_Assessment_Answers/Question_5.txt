@@ -1,0 +1,7 @@
+Question 5 - Publish the Project to GitHub
+
+git remote add origin git@github.com:karthik/library-app.git
+git push -u origin main
+git remote -v
+
+The first command connects the local repository to GitHub. The push uploads main and sets origin/main as its upstream. The last command checks the remote settings.

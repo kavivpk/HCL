@@ -1,0 +1,14 @@
+Question 7 - Keep Unwanted Files Out of Git
+
+ .gitignore file:
+
+/config.env
+/build/
+/*.log
+!/audit.log
+
+git status
+git add .gitignore main.c utils.c audit.log
+git commit -m "Add source files and gitignore"
+
+The ignore rules exclude config.env, the build folder and log files, but allow audit.log to be tracked.

@@ -1,0 +1,7 @@
+Question 4 - Clone the Team Repository
+
+git clone https://github.com/techsoft/inventory-system.git inventory
+cd inventory
+git log --oneline
+
+The repository is cloned into inventory, and the last command displays its commit history one line per commit.
