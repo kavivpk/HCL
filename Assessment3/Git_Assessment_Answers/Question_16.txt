@@ -1,0 +1,7 @@
+Question 16 - Cancel a Merge
+
+git diff --name-only --diff-filter=U
+git merge --abort
+git status
+
+The first command lists only conflicted files. The merge abort command restores main and the working directory to the state before the merge started. The status command should show a clean working directory.

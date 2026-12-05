@@ -1,0 +1,12 @@
+Question 18 - Resolve a Conflict During Rebase
+
+Replace the conflicted line in pricing.c with:
+
+// define DISCOUNT_RATE 15
+
+git add pricing.c
+git rebase --continue
+
+If you want to cancel the rebase instead:
+
+git rebase --abort

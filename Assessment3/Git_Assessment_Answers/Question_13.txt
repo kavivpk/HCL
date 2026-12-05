@@ -1,0 +1,7 @@
+Question 13 - Fast-Forward a Feature Branch
+
+git switch main
+git merge --ff-only feature/search
+git log --oneline --graph --decorate
+
+The merge moves main forward to the feature commit only because a fast-forward is possible. No merge commit is created.

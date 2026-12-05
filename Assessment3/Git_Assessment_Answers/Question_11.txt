@@ -1,0 +1,8 @@
+Question 11 - Create a Feature Branch
+
+
+git switch -c feature/search
+git branch --show-current
+git branch
+
+The first command creates and switches to feature/search. The second command confirms the current branch. The third command lists the local branches.

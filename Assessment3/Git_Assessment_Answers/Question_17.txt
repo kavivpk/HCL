@@ -1,0 +1,10 @@
+Question 17 - Rebase a Feature onto main
+
+
+git switch feature/profile
+git rebase main
+git log --oneline --graph --decorate
+git switch main
+git merge --ff-only feature/profile
+
+The rebase places P1 and P2 on top of C4. The final merge moves main forward with no merge commit.

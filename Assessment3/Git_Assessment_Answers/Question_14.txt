@@ -1,0 +1,8 @@
+Question 14 - Merge Parallel Work with a Merge Commit
+
+
+git switch main
+git merge --no-ff feature/reports -m " reports"
+git log --oneline --graph --decorate
+
+The --no-ff option forces Git to create a merge commit even if a fast-forward is possible. The merge commit joins Vikram's and Lakshmi's work.

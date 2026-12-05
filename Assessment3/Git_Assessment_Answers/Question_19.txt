@@ -1,0 +1,14 @@
+Question 19 - Merge or Rebase a Shared Branch
+
+Use merge, not rebase. feature/api is already pushed and other teammates have pulled it, so rebasing would rewrite commit IDs and could break their local work. Merging latest main into the feature branch adds the new main changes without changing any existing shared commits.
+
+
+git fetch origin
+git merge origin/main
+git push origin feature/api
+
+Resolve any conflicts, stage the resolved files, and finish the merge with:
+
+git add <resolved-files>
+git commit
+git push origin feature/api

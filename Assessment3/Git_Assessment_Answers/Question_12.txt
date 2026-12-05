@@ -1,0 +1,7 @@
+Question 12 - Rename and Delete Branches
+
+git branch -m featur/login feature/login
+git branch -d feature/signup
+git push origin --delete feature/signup
+
+The branch featur/login is renamed to feature/login. The local feature/signup branch is deleted because it is fully merged. The final command deletes feature/signup from origin.

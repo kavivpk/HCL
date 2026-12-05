@@ -1,0 +1,23 @@
+Question 20 - Merge an Invoice Feature to Production
+
+Run these commands in the project repository:
+
+git switch -c feature/invoice
+# Edit invoice.c and complete the invoice feature.
+git add invoice.c
+git commit -m "Add invoice generation"
+
+git fetch origin
+git merge origin/main
+
+Resolve the conflict in invoice.c by keeping both the teammate's changes and your invoice changes. Remove all conflict markers.
+git add invoice.c
+git commit
+git push origin feature/invoice
+
+git switch main
+git merge --no-ff feature/invoice -m "Merge feature/invoice into main"
+git push origin main
+
+git branch -d feature/invoice
+git push origin --delete feature/invoice
