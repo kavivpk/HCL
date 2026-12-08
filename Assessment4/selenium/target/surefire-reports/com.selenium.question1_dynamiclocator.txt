@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.selenium.question1_dynamiclocator
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.929 s -- in com.selenium.question1_dynamiclocator
