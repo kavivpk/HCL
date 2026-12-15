@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">1 method,   1 passed</span>
+                    <span class="method-stats">3 methods,   3 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,7 +103,17 @@
                     <div class="method-list-content passed suite-Surefire_suite">
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="com.selenium.question1_dynamiclocator" class="method navigator-link" hash-for-method="testDynamicLoginButton">testDynamicLoginButton</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.selenium.q6_datadriven" class="method navigator-link" hash-for-method="testLogin(standard_user, secret_sauce, success)">testLogin(standard_user, secret_sauce, success)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.selenium.q6_datadriven" class="method navigator-link" hash-for-method="testLogin(locked_out_user, secret_sauce, locked)">testLogin(locked_out_user, secret_sauce, locked)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Surefire_suite" title="com.selenium.q6_datadriven" class="method navigator-link" hash-for-method="testLogin(invalid_user, wrong_pass, invalid)">testLogin(invalid_user, wrong_pass, invalid)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Surefire_suite -->
@@ -121,14 +131,31 @@
           <div class="suite-Surefire_suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">com.selenium.question1_dynamiclocator</span>
+              <span class="class-name">com.selenium.q6_datadriven</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="testDynamicLoginButton">
-                  </a> <!-- testDynamicLoginButton -->
-                  <span class="method-name">testDynamicLoginButton</span>
+                  <a name="testLogin(standard_user, secret_sauce, success)">
+                  </a> <!-- testLogin(standard_user, secret_sauce, success) -->
+                  <span class="method-name">testLogin</span>
+                  <span class="parameters">(standard_user,secret_sauce,success)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLogin(locked_out_user, secret_sauce, locked)">
+                  </a> <!-- testLogin(locked_out_user, secret_sauce, locked) -->
+                  <span class="method-name">testLogin</span>
+                  <span class="parameters">(locked_out_user,secret_sauce,locked)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLogin(invalid_user, wrong_pass, invalid)">
+                  </a> <!-- testLogin(invalid_user, wrong_pass, invalid) -->
+                  <span class="method-name">testLogin</span>
+                  <span class="parameters">(invalid_user,wrong_pass,invalid)</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -149,7 +176,7 @@
       &lt;/method-selector&gt;
     &lt;/method-selectors&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;com.selenium.question1_dynamiclocator&quot;/&gt;
+      &lt;class name=&quot;com.selenium.q6_datadriven&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Surefire test --&gt;
 &lt;/suite&gt; &lt;!-- Surefire suite --&gt;
@@ -189,16 +216,24 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(1);
+data.addRows(3);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'testDynamicLoginButton')
-data.setCell(0, 2, 'com.selenium.question1_dynamiclocator')
-data.setCell(0, 3, 1278);
+data.setCell(0, 1, 'testLogin')
+data.setCell(0, 2, 'com.selenium.q6_datadriven')
+data.setCell(0, 3, 3135);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'testLogin')
+data.setCell(1, 2, 'com.selenium.q6_datadriven')
+data.setCell(1, 3, 2661);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testLogin')
+data.setCell(2, 2, 'com.selenium.q6_datadriven')
+data.setCell(2, 3, 2488);
 window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 1 seconds</span>
+              <span class="suite-total-time">Total running time: 8 seconds</span>
               <div id="times-div-Surefire_suite">
               </div> <!-- times-div-Surefire_suite -->
             </div> <!-- times-div -->
@@ -213,9 +248,16 @@ return data;
         </div> <!-- panel -->
         <div panel-name="ignored-methods-Surefire_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">0 ignored methods</span>
+            <span class="header-content">1 ignored method</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">com.selenium.q6_datadriven</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">verifyHomePageLoad</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
         <div panel-name="chronological-Surefire_suite" class="panel">
@@ -224,18 +266,42 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">com.selenium.question1_dynamiclocator</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">com.selenium.q6_datadriven</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">setup</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
               <div class="configuration-method before">
                 <span class="method-name">setup</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-method before -->
               <div class="test-method">
-                <span class="method-name">testDynamicLoginButton</span>
-                <span class="method-start">5611 ms</span>
+                <span class="method-name">testLogin(locked_out_user, secret_sauce, locked)</span>
+                <span class="method-start">5229 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testLogin(standard_user, secret_sauce, success)</span>
+                <span class="method-start">5520 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">testLogin(invalid_user, wrong_pass, invalid)</span>
+                <span class="method-start">5613 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-method after">
                 <span class="method-name">tearDown</span>
-                <span class="method-start">6893 ms</span>
+                <span class="method-start">7726 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">8276 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">8675 ms</span>
               </div> <!-- configuration-method after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

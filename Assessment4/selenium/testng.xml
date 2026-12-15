@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BankingLoginSuite" data-provider-thread-count="3">
+    <test name="DataDrivenLoginTest">
+        <classes>
+            <class name="com.selenium.q6_datadriven"/>
+        </classes>
+    </test>
+</suite>
